@@ -1,3 +1,5 @@
+> Fork of [Olu93/project_multimedia_retrieval](https://github.com/Olu93/project_multimedia_retrieval), a team project by Olusanmi Hundogan, Filippo Maria Libardi and Christian Moll. The fork is level with upstream.
+
 # Multimedia Retrieval System
 In order to install the system is sufficient to clone the repository to a local folder.
 
@@ -6,6 +8,8 @@ mkdir mmr_project
 cd mmr_project
 git clone git@github.com:Olu93/project_multimedia_retrieval.git
 ```
+Large files are stored with Git LFS, so run `git lfs pull` after cloning.
+
 When downloaded the structure of the project should look like indicated in structure.txt.
 
 The project requires different packages to be installed, this can be done either using Anaconda or pip package managers.
@@ -18,7 +22,7 @@ conda activate mmr_system_env
 ```
 Pip:
 ```
-pip install -r requirements
+pip install -r requirements.txt
 ```
 
 
